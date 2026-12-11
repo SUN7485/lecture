@@ -10,6 +10,6 @@
 
 **Right now.** Paused since 22 Oct (inferred from commits). Open: PDF-imported decks export PowerPoint through the wrong writer on the desktop app, and whether to loosen the fidelity check for real lectures (a product call he hasn't made).
 
-**His rules.** His 12 standing rules (approved 11 Dec 2026) live in his claude.ai memory, in /preferences.md. They apply here; this brief does not repeat them.
+**His rules.** His standing rules (17 as of 12 Dec 2026) live in his claude.ai memory, in /preferences.md. They apply here; this brief does not repeat them.
 
 **Keep this current.** If work restarts, update this brief in both copies (his claude.ai memory and here) and the repo's CONTEXT.md together.
